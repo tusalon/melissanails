@@ -1,22 +1,22 @@
-// sw.js - Service Worker para YVNaranjo Nails
+// sw.js - Service Worker para Melissa_nails 
 
-const CACHE_NAME = 'yvnaranjonails-v1';
+const CACHE_NAME = 'melissanails-v1';
 const urlsToCache = [
-  '/yvnaranjonails/',
-  '/yvnaranjonails/index.html',
-  '/yvnaranjonails/admin.html',
-  '/yvnaranjonails/admin-login.html',
-  '/yvnaranjonails/setup-wizard.html',
-  '/yvnaranjonails/editar-negocio.html',
-  '/yvnaranjonails/manifest.json',
-  '/yvnaranjonails/icons/icon-72x72.png',
-  '/yvnaranjonails/icons/icon-96x96.png',
-  '/yvnaranjonails/icons/icon-128x128.png',
-  '/yvnaranjonails/icons/icon-144x144.png',
-  '/yvnaranjonails/icons/icon-152x152.png',
-  '/yvnaranjonails/icons/icon-192x192.png',
-  '/yvnaranjonails/icons/icon-384x384.png',
-  '/yvnaranjonails/icons/icon-512x512.png'
+  '/melissanails/',
+  '/melissanails/index.html',
+  '/melissanails/admin.html',
+  '/melissanails/admin-login.html',
+  '/melissanails/setup-wizard.html',
+  '/melissanails/editar-negocio.html',
+  '/melissanails/manifest.json',
+  '/melissanails/icons/icon-72x72.png',
+  '/melissanails/icons/icon-96x96.png',
+  '/melissanails/icons/icon-128x128.png',
+  '/melissanails/icons/icon-144x144.png',
+  '/melissanails/icons/icon-152x152.png',
+  '/melissanails/icons/icon-192x192.png',
+  '/melissanails/icons/icon-384x384.png',
+  '/melissanails/icons/icon-512x512.png'
 ];
 
 // ============================================
@@ -108,7 +108,7 @@ self.addEventListener('fetch', event => {
           }
           // Si no hay cache y es imagen, devolver icon por defecto
           if (event.request.url.match(/\.(jpg|jpeg|png|gif|svg|webp)$/)) {
-            return caches.match('/yvnaranjonails/icons/icon-192x192.png');
+            return caches.match('/melissanails/icons/icon-192x192.png');
           }
           return new Response('Error de red', { status: 408 });
         });
@@ -138,6 +138,6 @@ self.addEventListener('message', event => {
   }
 });
 
-console.log('✅ Service Worker configurado para YVNaranjo Nails');
+console.log('✅ Service Worker configurado para Melissa_nails ');
 console.log('📦 Cache:', CACHE_NAME);
 console.log('📄 Archivos a cachear:', urlsToCache.length);

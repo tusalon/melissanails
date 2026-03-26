@@ -1,20 +1,20 @@
 {
-  "name": "YVNaranjo Nails",
-  "short_name": "YVNaranjo",
+  "name": "Melissa_nails ",
+  "short_name": "Melissa_nails",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/yvnaranjonails/",
-  "scope": "/yvnaranjonails/",
+  "start_url": "/melissanails/",
+  "scope": "/melissanails/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/yvnaranjonails/icons/icon-192x192.png",
+      "src": "/melissanails/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/yvnaranjonails/icons/icon-512x512.png",
+      "src": "/melissanails/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
